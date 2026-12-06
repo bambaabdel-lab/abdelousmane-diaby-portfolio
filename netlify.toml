@@ -1,0 +1,22 @@
+[build]
+  publish = "."
+
+# Liste des publications (avec ou sans barre oblique finale)
+[[redirects]]
+  from = "/publications/"
+  to = "/publications.html"
+  status = 200
+
+# Chaque article s'affiche via le modèle article.html
+[[redirects]]
+  from = "/publications/:slug"
+  to = "/article.html"
+  status = 200
+
+# Pas de cache long : chaque redéploiement est visible tout de suite
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
