@@ -1,5 +1,3 @@
-# Nul n'est censé ignorer la loi. Mais l'État, lui, est censé informer.
-
 *À Bouaké, la saisie de jouets en pleine période de fêtes pose une question que le droit seul ne règle pas : comment appliquer la loi à ceux que l'on encourage à entreprendre ?*
 
 Une vidéo circule depuis quelques jours sur les réseaux sociaux. On y voit une inspectrice du commerce, représentant le Directeur régional du Commerce de la région du Gbêkê (dont Bouaké est le chef-lieu), mener une opération de contrôle de conformité des jouets en cette période de fêtes.
