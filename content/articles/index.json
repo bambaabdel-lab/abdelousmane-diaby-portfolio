@@ -1,0 +1,41 @@
+[
+  {
+    "slug": "developpement-economique-la-resilience-se-construit-de-l-interieur",
+    "category": "economy",
+    "date": "2026-11-16",
+    "title": {
+      "fr": "Développement économique : la résilience d’une nation se construit d’abord de l’intérieur",
+      "en": "Economic development: a nation’s resilience is built from within first"
+    },
+    "excerpt": {
+      "fr": "Les capitaux étrangers ne suffisent pas. Pourquoi l’exemple japonais des PME et de la structuration des chaînes de valeur mérite d’être étudié par la Côte d’Ivoire.",
+      "en": "Foreign capital is not enough. Why Japan’s example of SMEs and value-chain structuring deserves study by Côte d’Ivoire."
+    }
+  },
+  {
+    "slug": "cote-d-ivoire-des-capitaux-etrangers-aux-champions-nationaux",
+    "category": "economy",
+    "date": "2026-11-14",
+    "title": {
+      "fr": "Côte d’Ivoire : des capitaux étrangers aux champions nationaux",
+      "en": "Côte d’Ivoire: from foreign capital to national champions"
+    },
+    "excerpt": {
+      "fr": "Comment le choix macroéconomique de 2011 a installé un modèle tourné vers l’extérieur, et pourquoi le moment est venu de rééquilibrer en faveur des entreprises ivoiriennes.",
+      "en": "How the macroeconomic choice made in 2011 built an outward-looking model, and why it is now time to rebalance in favour of Ivorian companies."
+    }
+  },
+  {
+    "slug": "lettre-ouverte-journees-portes-ouvertes-dgi",
+    "category": "business",
+    "date": "2026-11-13",
+    "title": {
+      "fr": "Lettre ouverte : des « Journées portes ouvertes de la DGI » pour formaliser les PME",
+      "en": "Open letter: “DGI open days” to help SMEs formalise"
+    },
+    "excerpt": {
+      "fr": "Une proposition adressée au ministre, en lien avec l’atelier lancé pour réduire l’informalité des PME : informer, régulariser et accompagner pour élargir durablement l’assiette fiscale.",
+      "en": "A proposal addressed to the minister, linked to the workshop launched to reduce SME informality: inform, regularise and support to durably broaden the tax base."
+    }
+  }
+]

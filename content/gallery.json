@@ -1,0 +1,44 @@
+[
+  {
+    "src": "/assets/img/gallery/photo-01.jpg",
+    "alt": {
+      "fr": "Abdel Diaby Ousmane souriant, en veste à carreaux, devant un mur végétal",
+      "en": "Abdel Diaby Ousmane smiling, in a checked blazer, in front of a green wall"
+    }
+  },
+  {
+    "src": "/assets/img/gallery/photo-02.jpg",
+    "alt": {
+      "fr": "Abdel Diaby Ousmane en costume bleu marine, à côté d’un drapeau ivoirien",
+      "en": "Abdel Diaby Ousmane in a navy suit, beside an Ivorian flag"
+    }
+  },
+  {
+    "src": "/assets/img/gallery/photo-03.jpg",
+    "alt": {
+      "fr": "Portrait d’Abdel Diaby Ousmane en costume bleu marine et chemise claire, sur fond gris",
+      "en": "Portrait of Abdel Diaby Ousmane in a navy suit and light shirt, on a grey background"
+    }
+  },
+  {
+    "src": "/assets/img/gallery/photo-04.jpg",
+    "alt": {
+      "fr": "Abdel Diaby Ousmane en chemise blanche, souriant, dans une salle d’événement",
+      "en": "Abdel Diaby Ousmane in a white shirt, smiling, in an event room"
+    }
+  },
+  {
+    "src": "/assets/img/gallery/photo-05.jpg",
+    "alt": {
+      "fr": "Portrait d’Abdel Diaby Ousmane en costume et cravate bleu marine",
+      "en": "Portrait of Abdel Diaby Ousmane in a navy suit and tie"
+    }
+  },
+  {
+    "src": "/assets/img/gallery/photo-06.jpg",
+    "alt": {
+      "fr": "Abdel Diaby Ousmane à son bureau, en tenue traditionnelle bleue brodée et calot blanc",
+      "en": "Abdel Diaby Ousmane at his desk, in a blue embroidered traditional outfit and white cap"
+    }
+  }
+]
