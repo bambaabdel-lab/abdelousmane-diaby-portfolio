@@ -1,5 +1,3 @@
-# Ignorance of the law is no excuse. But the State is expected to inform.
-
 *In Bouaké, the seizure of toys in the middle of the festive season raises a question that the law alone cannot settle: how should the law be applied to the very people we encourage to start businesses?*
 
 A video has been circulating on social media for the past few days. In it, a trade inspector, representing the Regional Director of Commerce for the Gbêkê region (whose capital is Bouaké), carries out a toy conformity inspection during the holiday season.
